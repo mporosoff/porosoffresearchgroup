@@ -182,26 +182,89 @@
   .navcard p{margin:0;color:var(--muted);font-size:.92rem;line-height:1.5;}
   .quicklinks{margin:14px 0 0;font-size:.9rem;color:var(--muted);}
   @media (max-width:880px){ .navcards{grid-template-columns:1fr;} }
+
+  /* ===== SOP template alignment ===== */
+  .site-nav{background:rgba(10,22,40,0.97);border-bottom:1px solid var(--border,rgba(200,169,81,0.25));padding:0 2rem;height:64px;display:flex;align-items:center;justify-content:space-between}
+  .nav-brand{font-family:var(--font-display);color:var(--gold);font-size:1.05rem;text-decoration:none;white-space:nowrap}
+  .nav-sub{font-family:var(--mono);font-size:0.65rem;letter-spacing:0.22em;text-transform:uppercase;color:rgba(255,255,255,0.55)}
+  .page-nav{background:var(--panel);border-bottom:1px solid var(--accent-soft);position:sticky;top:0;z-index:50;box-shadow:0 2px 10px rgba(10,22,40,0.06)}
+  .page-nav-inner{max-width:960px;margin:0 auto;display:flex;overflow-x:auto;padding:0 1rem}
+  .page-nav a{font-family:var(--mono);font-size:0.7rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--muted);text-decoration:none;padding:0.85rem 1.1rem;white-space:nowrap;border-bottom:2px solid transparent}
+  .page-nav a:hover{color:var(--ink);border-bottom-color:var(--gold)}
+  .page-nav a.active{color:var(--ink);border-bottom-color:var(--accent);font-weight:500}
+  .container{max-width:960px;margin:0 auto;padding:0 2rem}
+  .hero{padding:2.6rem 0 1.4rem;border-bottom:none}
+  .sec-label{font-family:var(--mono);font-size:0.68rem;letter-spacing:0.22em;text-transform:uppercase;color:var(--accent);margin-bottom:0.6rem;display:block}
+  h1.sop-title{font-family:var(--font-display);font-size:clamp(1.7rem,3.4vw,2.5rem);font-weight:700;color:var(--ink);line-height:1.18;letter-spacing:0;margin:0}
+  h1.sop-title em{font-style:italic;color:var(--accent)}
+  .hero .lead{color:var(--muted);font-size:0.97rem;margin:0.7rem 0 0;max-width:72ch}
+  .meta-badges{display:flex;flex-wrap:wrap;gap:0.5rem;margin-top:1.1rem}
+  .badge{font-family:var(--mono);font-size:0.66rem;letter-spacing:0.04em;padding:0.3rem 0.7rem;border:1px solid var(--border,rgba(200,169,81,0.3));border-radius:var(--radius);background:var(--panel);color:var(--ink)}
+  .badge b{color:var(--accent-dark);font-weight:600}
+  .toc{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);padding:1rem 1.3rem;margin:1.4rem 0 2.2rem}
+  .toc-label{font-family:var(--mono);font-size:0.65rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--muted);margin-bottom:0.5rem}
+  .toc ul{list-style:none;display:flex;flex-wrap:wrap;gap:0.5rem;margin:0;padding:0;counter-reset:none}
+  .toc li{margin:0}
+  .toc a{font-size:0.85rem;color:var(--accent-dark);text-decoration:none;display:inline-flex;align-items:center;gap:0.4rem;background:rgba(200,169,81,0.08);border:1px solid var(--border,rgba(200,169,81,0.3));border-radius:2rem;padding:0.3rem 0.9rem;border-left:1px solid var(--border,rgba(200,169,81,0.3))}
+  .toc a::before{content:"\2193";font-family:var(--mono);font-size:0.75rem;color:var(--accent)}
+  .toc a:hover{color:var(--ink);background:rgba(200,169,81,0.18);border-color:var(--accent)}
+  .toc a .n{display:none}
+  section.sop{padding:0;border-bottom:none;margin:0 0 2.5rem;scroll-margin-top:72px}
+  .sec-head{display:flex;align-items:baseline;gap:0.9rem;border-bottom:2px solid var(--border,rgba(200,169,81,0.3));padding-bottom:0.6rem;margin:0 0 1.2rem}
+  .sec-num{font-family:var(--mono);font-size:0.85rem;color:var(--accent);font-weight:500}
+  h2.sec-title{font-family:var(--font-display);font-size:1.45rem;font-weight:700;color:var(--ink);display:block;margin:0;letter-spacing:0}
+  .box{border:1px solid;border-left-width:4px;border-radius:var(--radius);padding:0.85rem 1.1rem 0.85rem 1.1rem;margin:1rem 0;font-size:0.96rem;position:static}
+  .box .box-label{font-family:var(--mono);font-size:0.64rem;letter-spacing:0.18em;text-transform:uppercase;display:block;margin-bottom:0.3rem}
+  .box.info{background:var(--note-bg);border-color:var(--note-line);color:#1c4f87}.box.info .box-label{color:var(--note)}
+  .box.warn{background:var(--warn-bg);border-color:var(--warn-line);color:#7a5410}.box.warn .box-label{color:var(--warn)}
+  .box.danger{background:var(--safety-bg);border-color:var(--safety-line);color:#7a241a}.box.danger .box-label{color:var(--safety)}
+  .box.ok{background:var(--tip-bg);border-color:var(--tip-line);color:#15623c}.box.ok .box-label{color:var(--tip)}
+  table.sop-table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:0.9rem;background:var(--panel);box-shadow:none;border:none;border-radius:0}
+  table.sop-table th{font-family:var(--mono);font-size:0.68rem;letter-spacing:0.12em;text-transform:uppercase;text-align:left;color:var(--ink);background:rgba(200,169,81,0.12);padding:0.6rem 0.8rem;border:1px solid var(--line)}
+  table.sop-table td{padding:0.55rem 0.8rem;border:1px solid var(--line);vertical-align:top}
+  table.sop-table tr:nth-child(even) td{background:rgba(10,22,40,0.02)}
+  .card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1rem;margin:1.4rem 0}
+  a.sec-card{display:block;background:var(--panel);border:1px solid var(--line);border-top:3px solid var(--accent);border-radius:var(--radius);box-shadow:none;padding:1.2rem 1.3rem;text-decoration:none;color:var(--ink);transition:box-shadow .15s}
+  a.sec-card:hover{box-shadow:0 6px 18px rgba(10,22,40,0.10);transform:none;border-color:var(--line)}
+  a.sec-card .card-tag{font-family:var(--mono);font-size:0.64rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--accent)}
+  a.sec-card h3{margin:0.35rem 0 0.4rem;color:var(--accent-dark)}
+  a.sec-card p{font-size:0.85rem;color:var(--muted);margin:0}
+  footer{border-top:1px solid var(--border,rgba(200,169,81,0.3));margin-top:3rem;padding:1.6rem 2rem 2.4rem;background:var(--panel)}
+  .footer-inner{max-width:960px;margin:0 auto;font-size:0.8rem;color:var(--muted)}
+  .footer-inner a{color:var(--accent-dark)}
+  @media (max-width:640px){.site-nav{padding:0 1.1rem}.nav-sub{display:none}.container{padding:0 1.1rem}}
+
 </style>
 </head>
-<body>
-<div class="wrap">
-  <nav id="sidebar">
-    <div class="brand">SRI 8610C&nbsp;GC <small>PeakSimple Student Guide</small></div>
-    <div class="pagenav"><a class="" href="index.html">⌂ Guide Home</a><a class="" href="page-startup.html">Startup / Shutdown</a><a class="" href="page-operation.html">Operation & Runs</a><a class="" href="page-data.html">Data & Export</a><a class="current" href="page-troubleshooting.html">Troubleshooting & Maint.</a></div>
-    <div class="toclabel">On this page</div>
-    <ul id="toc"><li><a href="#trouble">Troubleshooting</a></li><li><a href="#maintenance">Maintenance & Consumables</a></li><li><a href="#glossary">Glossary</a></li></ul>
-  </nav>
-  <main id="top">
-    <header class="hero">
-      <span class="kicker"><a href="index.html" style="color:inherit;text-decoration:none">&larr; Guide Home</a></span>
-      <h1>Troubleshooting &amp; Maintenance</h1>
-      <p class="sub">Common problems and fixes, plus basic consumables and maintenance pointers.</p>
-    </header>
-<section id="trouble">
-      <h2><span class="secnum">1</span>Troubleshooting</h2>
+<body id="top">
+<nav class="site-nav">
+  <a class="nav-brand" href="https://porosoffresearchgroup.com/group.html">Porosoff Research Group</a>
+  <span class="nav-sub">Standard Operating Procedures</span>
+</nav>
+<div class="page-nav">
+  <div class="page-nav-inner">
+      <a href="../SOPs/index.html">&#8962; All SOPs</a>
+      <a href="index.html">Overview</a>
+      <a href="page-startup.html">Startup</a>
+      <a href="page-operation.html">Operation</a>
+      <a href="page-data.html">Data &amp; Export</a>
+      <a href="page-troubleshooting.html" class="active">Troubleshooting</a>
+  </div>
+</div>
+<div class="container">
+    <div class="hero">
+      <span class="sec-label"><a href="index.html" style="color:inherit;text-decoration:none">&larr; Guide Home</a></span>
+      <h1 class="sop-title">Troubleshooting &amp; Maintenance</h1>
+      <p class="lead">Common problems and fixes, plus basic consumables and maintenance pointers.</p>
+    </div>
+    <div class="toc">
+      <div class="toc-label">On this page</div>
+      <ul><li><a href="#trouble">Troubleshooting</a></li><li><a href="#maintenance">Maintenance & Consumables</a></li><li><a href="#glossary">Glossary</a></li></ul>
+    </div>
+<section class="sop" id="trouble">
+      <div class="sec-head"><span class="sec-num">01</span><h2 class="sec-title">Troubleshooting</h2></div>
       <p class="lead">The most common beginner problems and what to check first. If a fix involves gas plumbing, electronics, or you're unsure — stop and ask your PI or call SRI tech support (number below).</p>
-      <table class="tbl">
+      <table class="sop-table">
         <tr><th style="width:34%">Symptom</th><th>Likely cause &amp; what to try</th></tr>
         <tr><td>"Acquisition system is not functioning"</td><td>PeakSimple can't reach the GC. Check the USB cable, that the GC is powered on, and that <span class="menu">Edit &gt; Overall</span> has the right <b>board (302)</b> and <b>COM/USB port</b>.</td></tr>
         <tr><td>No peaks at all</td><td>The valve may not have injected — check the <b>event table</b> relay letter and time, and that sample gas is actually flowing to the loop. Confirm you're viewing the right <b>channel</b>. For the FID side, make sure the <b>flame is lit</b>.</td></tr>
@@ -214,13 +277,13 @@
         <tr><td>Results window is empty</td><td>No components defined, or the channel isn't integrating. Check <span class="menu">Edit &gt; Channels</span> → the <b>Integrate</b> box for that channel, and that the component table is loaded.</td></tr>
         <tr><td>Extra / ghost peaks</td><td>Carryover from a previous injection or contamination. Run a blank, check valve timing, and confirm the loop is fully flushed between runs.</td></tr>
       </table>
-      <div class="call note"><span class="ic">&#8505;</span><b class="lbl">SRI Tech Support</b>
+      <div class="box info"><span class="box-label">SRI Tech Support</span>
       SRI is genuinely responsive by phone: <b>(310) 214-5092</b>. Have your GC model (8610C) and a description of the symptom ready.</div>
     </section>
-<section id="maintenance">
-      <h2><span class="secnum">2</span>Maintenance &amp; Consumables</h2>
+<section class="sop" id="maintenance">
+      <div class="sec-head"><span class="sec-num">02</span><h2 class="sec-title">Maintenance &amp; Consumables</h2></div>
       <p class="lead">A GC needs routine upkeep to keep giving trustworthy numbers. This is a <b>basic</b> overview of the parts that wear out or get consumed — what they are, how you know they need attention, and where the full replacement procedure lives. <b>Always follow the SRI manual or call tech support for the actual procedure;</b> several involve hot zones, hydrogen, and delicate parts.</p>
-      <table class="tbl">
+      <table class="sop-table">
         <tr><th>Item</th><th>What &amp; why</th><th>Signs it needs attention</th><th>Procedure</th></tr>
         <tr><td><b>H₂ supply / generator</b></td><td>Hydrogen runs the carrier, TCD reference and FID flame; a generator makes it on demand (safer than a cylinder).</td><td>Pressure won't hold; spent generator desiccant; rising baseline noise.</td><td>Generator manual; SRI tech support.</td></tr>
         <tr><td><b>Gas filters / moisture &amp; O₂ traps</b></td><td>Traps on the carrier line keep oxygen and water off the columns and TCD — the single biggest thing protecting column life.</td><td>Indicating trap changes colour; baseline drift; shifting retention; lost sensitivity.</td><td>Replace when spent (manual); never let them run out.</td></tr>
@@ -230,15 +293,15 @@
         <tr><td><b>Columns (packed)</b></td><td>Your MolSieve 5A / HayeSep D / Alumina columns separate the gases; they degrade with age and O₂/water exposure.</td><td>Tailing or broadening peaks, shifting retention, poor resolution that bake-out won't fix.</td><td>SRI "Column Installation" doc. Note: <b>packed columns cannot be solvent-rinsed</b> (only capillary columns can) — they're replaced.</td></tr>
         <tr><td><b>Injector septum &amp; ferrules</b></td><td>The on-column injection port uses a septum and graphite ferrules that wear.</td><td>Inlet leaks, ghost peaks, pressure won't hold.</td><td>SRI manual; replace as needed.</td></tr>
       </table>
-      <div class="call note"><span class="ic">&#8505;</span><b class="lbl">Where the full procedures live</b>
+      <div class="box info"><span class="box-label">Where the full procedures live</span>
       This page is intentionally brief. For step-by-step replacement use the <b>8610C Manual — Part 8 (Maintenance)</b> and the specific SRI documents (Air Compressor Filter Kit, methanizer kit, Column Installation, valve actuator manuals) on the <a href="https://srigc.com/public/documents-downloads" target="_blank" rel="noopener">SRI documents &amp; downloads page</a>, the <b>SRI GC Training YouTube channel</b>, and <b>SRI Tech Support (310)&nbsp;214-5092</b>.</div>
-      <div class="call warn"><span class="ic">&#9888;</span><b class="lbl">Before any maintenance</b>
+      <div class="box warn"><span class="box-label">Before any maintenance</span>
       Cool hot zones, manage hydrogen safely (shut it at the source before opening the flow path), and never stop carrier to a hot column. When in doubt, stop and ask your PI or SRI.</div>
       <a class="backtop" href="#top">↑ back to top</a>
     </section>
-<section id="glossary">
-      <h2><span class="secnum">3</span>Glossary</h2>
-      <table class="tbl">
+<section class="sop" id="glossary">
+      <div class="sec-head"><span class="sec-num">03</span><h2 class="sec-title">Glossary</h2></div>
+      <table class="sop-table">
         <tr><th style="width:26%">Term</th><th>Plain-English meaning</th></tr>
         <tr><td><b>Chromatogram</b> (<code>.CHR</code>)</td><td>The signal-vs-time plot a detector produces during a run — the picture full of peaks.</td></tr>
         <tr><td><b>Peak</b></td><td>A bump in the chromatogram. One gas = one peak. Its <b>area</b> is proportional to how much of that gas there is.</td></tr>
@@ -259,8 +322,12 @@
       </table>
       <a class="backtop" href="#top">↑ back to top</a>
     </section>
-  </main>
-</div>
+  </div>
+<footer>
+  <div class="footer-inner">
+    SRI 8610C GC + PeakSimple — Student Guide &middot; Porosoff Research Group, University of Rochester. Verify all setpoints against your instrument before running. <a href="#top">&uarr; back to top</a>
+  </div>
+</footer>
 <script>
   // Active TOC highlight
   (function(){

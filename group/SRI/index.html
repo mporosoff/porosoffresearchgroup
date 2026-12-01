@@ -182,43 +182,106 @@
   .navcard p{margin:0;color:var(--muted);font-size:.92rem;line-height:1.5;}
   .quicklinks{margin:14px 0 0;font-size:.9rem;color:var(--muted);}
   @media (max-width:880px){ .navcards{grid-template-columns:1fr;} }
+
+  /* ===== SOP template alignment ===== */
+  .site-nav{background:rgba(10,22,40,0.97);border-bottom:1px solid var(--border,rgba(200,169,81,0.25));padding:0 2rem;height:64px;display:flex;align-items:center;justify-content:space-between}
+  .nav-brand{font-family:var(--font-display);color:var(--gold);font-size:1.05rem;text-decoration:none;white-space:nowrap}
+  .nav-sub{font-family:var(--mono);font-size:0.65rem;letter-spacing:0.22em;text-transform:uppercase;color:rgba(255,255,255,0.55)}
+  .page-nav{background:var(--panel);border-bottom:1px solid var(--accent-soft);position:sticky;top:0;z-index:50;box-shadow:0 2px 10px rgba(10,22,40,0.06)}
+  .page-nav-inner{max-width:960px;margin:0 auto;display:flex;overflow-x:auto;padding:0 1rem}
+  .page-nav a{font-family:var(--mono);font-size:0.7rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--muted);text-decoration:none;padding:0.85rem 1.1rem;white-space:nowrap;border-bottom:2px solid transparent}
+  .page-nav a:hover{color:var(--ink);border-bottom-color:var(--gold)}
+  .page-nav a.active{color:var(--ink);border-bottom-color:var(--accent);font-weight:500}
+  .container{max-width:960px;margin:0 auto;padding:0 2rem}
+  .hero{padding:2.6rem 0 1.4rem;border-bottom:none}
+  .sec-label{font-family:var(--mono);font-size:0.68rem;letter-spacing:0.22em;text-transform:uppercase;color:var(--accent);margin-bottom:0.6rem;display:block}
+  h1.sop-title{font-family:var(--font-display);font-size:clamp(1.7rem,3.4vw,2.5rem);font-weight:700;color:var(--ink);line-height:1.18;letter-spacing:0;margin:0}
+  h1.sop-title em{font-style:italic;color:var(--accent)}
+  .hero .lead{color:var(--muted);font-size:0.97rem;margin:0.7rem 0 0;max-width:72ch}
+  .meta-badges{display:flex;flex-wrap:wrap;gap:0.5rem;margin-top:1.1rem}
+  .badge{font-family:var(--mono);font-size:0.66rem;letter-spacing:0.04em;padding:0.3rem 0.7rem;border:1px solid var(--border,rgba(200,169,81,0.3));border-radius:var(--radius);background:var(--panel);color:var(--ink)}
+  .badge b{color:var(--accent-dark);font-weight:600}
+  .toc{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);padding:1rem 1.3rem;margin:1.4rem 0 2.2rem}
+  .toc-label{font-family:var(--mono);font-size:0.65rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--muted);margin-bottom:0.5rem}
+  .toc ul{list-style:none;display:flex;flex-wrap:wrap;gap:0.5rem;margin:0;padding:0;counter-reset:none}
+  .toc li{margin:0}
+  .toc a{font-size:0.85rem;color:var(--accent-dark);text-decoration:none;display:inline-flex;align-items:center;gap:0.4rem;background:rgba(200,169,81,0.08);border:1px solid var(--border,rgba(200,169,81,0.3));border-radius:2rem;padding:0.3rem 0.9rem;border-left:1px solid var(--border,rgba(200,169,81,0.3))}
+  .toc a::before{content:"\2193";font-family:var(--mono);font-size:0.75rem;color:var(--accent)}
+  .toc a:hover{color:var(--ink);background:rgba(200,169,81,0.18);border-color:var(--accent)}
+  .toc a .n{display:none}
+  section.sop{padding:0;border-bottom:none;margin:0 0 2.5rem;scroll-margin-top:72px}
+  .sec-head{display:flex;align-items:baseline;gap:0.9rem;border-bottom:2px solid var(--border,rgba(200,169,81,0.3));padding-bottom:0.6rem;margin:0 0 1.2rem}
+  .sec-num{font-family:var(--mono);font-size:0.85rem;color:var(--accent);font-weight:500}
+  h2.sec-title{font-family:var(--font-display);font-size:1.45rem;font-weight:700;color:var(--ink);display:block;margin:0;letter-spacing:0}
+  .box{border:1px solid;border-left-width:4px;border-radius:var(--radius);padding:0.85rem 1.1rem 0.85rem 1.1rem;margin:1rem 0;font-size:0.96rem;position:static}
+  .box .box-label{font-family:var(--mono);font-size:0.64rem;letter-spacing:0.18em;text-transform:uppercase;display:block;margin-bottom:0.3rem}
+  .box.info{background:var(--note-bg);border-color:var(--note-line);color:#1c4f87}.box.info .box-label{color:var(--note)}
+  .box.warn{background:var(--warn-bg);border-color:var(--warn-line);color:#7a5410}.box.warn .box-label{color:var(--warn)}
+  .box.danger{background:var(--safety-bg);border-color:var(--safety-line);color:#7a241a}.box.danger .box-label{color:var(--safety)}
+  .box.ok{background:var(--tip-bg);border-color:var(--tip-line);color:#15623c}.box.ok .box-label{color:var(--tip)}
+  table.sop-table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:0.9rem;background:var(--panel);box-shadow:none;border:none;border-radius:0}
+  table.sop-table th{font-family:var(--mono);font-size:0.68rem;letter-spacing:0.12em;text-transform:uppercase;text-align:left;color:var(--ink);background:rgba(200,169,81,0.12);padding:0.6rem 0.8rem;border:1px solid var(--line)}
+  table.sop-table td{padding:0.55rem 0.8rem;border:1px solid var(--line);vertical-align:top}
+  table.sop-table tr:nth-child(even) td{background:rgba(10,22,40,0.02)}
+  .card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1rem;margin:1.4rem 0}
+  a.sec-card{display:block;background:var(--panel);border:1px solid var(--line);border-top:3px solid var(--accent);border-radius:var(--radius);box-shadow:none;padding:1.2rem 1.3rem;text-decoration:none;color:var(--ink);transition:box-shadow .15s}
+  a.sec-card:hover{box-shadow:0 6px 18px rgba(10,22,40,0.10);transform:none;border-color:var(--line)}
+  a.sec-card .card-tag{font-family:var(--mono);font-size:0.64rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--accent)}
+  a.sec-card h3{margin:0.35rem 0 0.4rem;color:var(--accent-dark)}
+  a.sec-card p{font-size:0.85rem;color:var(--muted);margin:0}
+  footer{border-top:1px solid var(--border,rgba(200,169,81,0.3));margin-top:3rem;padding:1.6rem 2rem 2.4rem;background:var(--panel)}
+  .footer-inner{max-width:960px;margin:0 auto;font-size:0.8rem;color:var(--muted)}
+  .footer-inner a{color:var(--accent-dark)}
+  @media (max-width:640px){.site-nav{padding:0 1.1rem}.nav-sub{display:none}.container{padding:0 1.1rem}}
+
 </style>
 </head>
-<body>
-<div class="wrap">
-  <nav id="sidebar">
-    <div class="brand">SRI 8610C&nbsp;GC <small>PeakSimple Student Guide</small></div>
-    <div class="pagenav"><a class="current" href="index.html">⌂ Guide Home</a><a class="" href="page-startup.html">Startup / Shutdown</a><a class="" href="page-operation.html">Operation & Runs</a><a class="" href="page-data.html">Data & Export</a><a class="" href="page-troubleshooting.html">Troubleshooting & Maint.</a></div>
-    <div class="toclabel">On this page</div>
-    <ul id="toc"><li><a href="#instrument">Know Your Instrument</a></li><li><a href="#settings">Your Lab's Settings</a></li><li><a href="#sources">Sources</a></li></ul>
-  </nav>
-  <main id="top">
-    <header class="hero">
-      <span class="kicker">Lab Standard Operating Guide</span>
-      <h1>SRI&nbsp;8610C GC &amp; PeakSimple — Student Guide</h1>
-      <p class="sub">Everything you need to run the lab's reverse water-gas shift (RWGS) GC — split into focused sections so you can jump straight to what you need.</p>
-      <div class="meta">
-        <span><b>Instrument:</b> SRI 8610C (TCD / FID / Methanizer)</span>
-        <span><b>Software:</b> PeakSimple</span>
-        <span><b>Sampling:</b> Auto gas-sampling valve off a gas stream</span>
-        <span><b>Lab:</b> <span contenteditable="true" class="val" style="min-width:160px">Porosoff Lab — U. Rochester</span></span>
+<body id="top">
+<nav class="site-nav">
+  <a class="nav-brand" href="https://porosoffresearchgroup.com/group.html">Porosoff Research Group</a>
+  <span class="nav-sub">Standard Operating Procedures</span>
+</nav>
+<div class="page-nav">
+  <div class="page-nav-inner">
+      <a href="../SOPs/index.html">&#8962; All SOPs</a>
+      <a href="index.html" class="active">Overview</a>
+      <a href="page-startup.html">Startup</a>
+      <a href="page-operation.html">Operation</a>
+      <a href="page-data.html">Data &amp; Export</a>
+      <a href="page-troubleshooting.html">Troubleshooting</a>
+  </div>
+</div>
+<div class="container">
+    <div class="hero">
+      <span class="sec-label">Lab Standard Operating Guide</span>
+      <h1 class="sop-title">SRI&nbsp;8610C GC &amp; PeakSimple — Student Guide</h1>
+      <p class="lead">Everything you need to run the lab's reverse water-gas shift (RWGS) GC — split into focused sections so you can jump straight to what you need.</p>
+      <div class="meta-badges">
+      <span class="badge">Instrument: <b>SRI 8610C (TCD / FID / Methanizer)</b></span>
+      <span class="badge">Software: <b>PeakSimple</b></span>
+      <span class="badge">Sampling: <b>Auto gas-sampling valve off a gas stream</b></span>
+      <span class="badge">Lab: <b>Porosoff Lab — U. Rochester</b></span>
       </div>
-    </header>
-    <div class="navcards">
-      <a class="navcard" href="page-startup.html"><div class="nc-k">Section A</div><h3>Startup, Shutdown &amp; Standby</h3><p>Safety, gases, reaching temperature, lighting the FID, connecting PeakSimple, the standby/shutdown routine, and the column bake-out.</p></a>
-      <a class="navcard" href="page-operation.html"><div class="nc-k">Section B</div><h3>Running Samples</h3><p>The PeakSimple window, loading &amp; editing methods, single injections, automated series runs (AutoQueue), and file naming.</p></a>
-      <a class="navcard" href="page-data.html"><div class="nc-k">Section C</div><h3>Data Analysis &amp; Export</h3><p>Peak integration, building calibration curves, reading results, and exporting a whole experiment to Excel.</p></a>
-      <a class="navcard" href="page-troubleshooting.html"><div class="nc-k">Section D</div><h3>Troubleshooting &amp; Maintenance</h3><p>Fixes for common problems, plus consumables and where to find part-replacement procedures.</p></a>
+    </div>
+    <div class="toc">
+      <div class="toc-label">On this page</div>
+      <ul><li><a href="#instrument">Know Your Instrument</a></li><li><a href="#settings">Your Lab's Settings</a></li><li><a href="#sources">Sources</a></li></ul>
+    </div>
+    <div class="card-grid">
+      <a class="sec-card" href="page-startup.html"><span class="card-tag">Section A</span><h3>Startup, Shutdown &amp; Standby</h3><p>Safety, gases, reaching temperature, lighting the FID, connecting PeakSimple, the standby/shutdown routine, and the column bake-out.</p></a>
+      <a class="sec-card" href="page-operation.html"><span class="card-tag">Section B</span><h3>Running Samples</h3><p>The PeakSimple window, loading &amp; editing methods, single injections, automated series runs (AutoQueue), and file naming.</p></a>
+      <a class="sec-card" href="page-data.html"><span class="card-tag">Section C</span><h3>Data Analysis &amp; Export</h3><p>Peak integration, building calibration curves, reading results, and exporting a whole experiment to Excel.</p></a>
+      <a class="sec-card" href="page-troubleshooting.html"><span class="card-tag">Section D</span><h3>Troubleshooting &amp; Maintenance</h3><p>Fixes for common problems, plus consumables and where to find part-replacement procedures.</p></a>
     </div>
     <p class="quicklinks">Reference: <a href="page-operation.html#cheatsheet">Printable cheat sheet</a> &middot; <a href="page-troubleshooting.html#glossary">Glossary</a> &middot; <a href="#settings">Your Lab's Settings</a> &middot; <a href="#sources">Sources</a></p>
-    <div class="call note"><span class="ic">&#8505;</span><b class="lbl">How to use this guide</b>
+    <div class="box info"><span class="box-label">How to use this guide</span>
     New to the instrument? Open <a href="page-startup.html">Startup</a> and read <a href="page-startup.html#safety">Safety</a> first. Day-to-day, jump straight to the section you need from the four cards above. Purple dashed boxes are values your lab fills in once. Menu paths look like <span class="menu">Edit &gt; Overall</span>.</div>
-<section id="instrument">
-      <h2><span class="secnum">1</span>Know Your Instrument</h2>
+<section class="sop" id="instrument">
+      <div class="sec-head"><span class="sec-num">01</span><h2 class="sec-title">Know Your Instrument</h2></div>
       <p class="lead">Before touching any software, it helps to picture what the GC actually does. A <b>gas chromatograph (GC)</b> takes a tiny, fixed-size puff of your gas mixture, pushes it through long thin tubes called <b>columns</b>, and separates the mixture into its individual gases. Each gas exits the column at its own characteristic time (its <b>retention time</b>) and passes a <b>detector</b> that produces a <b>peak</b>. Bigger peak = more of that gas. PeakSimple is the program that records those peaks and turns them into numbers.</p>
 
       <h3>The four parts that matter to you</h3>
-      <table class="tbl">
+      <table class="sop-table">
         <tr><th style="width:22%">Part</th><th>What it does (plain English)</th></tr>
         <tr><td><b>Gas-sampling valve (GSV)</b><br>(two on this GC)</td><td>Instead of injecting liquid with a syringe, a fixed-volume <b>sample loop</b> fills with gas from your reactor stream. Rotating the valve injects that exact volume onto the column. It's automatic and extremely repeatable. The valve is moved by a <b>relay</b> in PeakSimple: relay <b>OFF = LOAD</b> (loop filling), relay <b>ON = INJECT</b> (loop swept onto the column).</td></tr>
         <tr><td><b class="pill chip-tcd">TCD</b> detector</td><td><b>Thermal Conductivity Detector.</b> A near-universal detector that responds to a gas by how its thermal conductivity differs from the carrier. On this GC it measures the <b>fixed/permanent gases</b>: O₂, N₂, Ar, CO, CH₄, CO₂. Best for higher concentrations (~hundreds of ppm and up); non-destructive. <b>Important limitation:</b> a TCD cannot detect a gas identical to its carrier — because the carrier here is H₂, <b>H₂ is invisible on the TCD</b>.</td></tr>
@@ -284,12 +347,12 @@
         <figcaption><b>Your gas path.</b> The sampling valve injects a fixed loop of reactor gas → columns separate it → fixed gases go to the <b style="color:#1c4f87">TCD</b>; carbon oxides + hydrocarbons pass the <b style="color:#a5281c">methanizer</b> (CO/CO₂ → CH₄) into the <b style="color:#a5281c">FID</b>. Exact column plumbing and valve count may differ slightly on your unit.</figcaption>
       </figure>
 
-      <div class="call note"><span class="ic">&#8505;</span><b class="lbl">Three channels, one run</b>
+      <div class="box info"><span class="box-label">Three channels, one run</span>
       One injection produces <b>three chromatograms at once</b> — your method records <b>Channel 1 = FID</b> (hydrocarbons), <b>Channel 2 = methanizer</b> (CO &amp; CO₂ measured as methane), and <b>Channel 3 = TCD</b> (permanent gases). You calibrate and read each channel separately: CO and CO₂ are quantified on the methanizer channel for sensitivity, the permanent gases (Ar/O₂, N₂, CO, CO₂…) on the TCD. <a href="page-operation.html#mymethod">See the method reference ↓</a></div>
 
-      <div class="call safety"><span class="ic">&#9888;</span><b class="lbl">Your carrier gas is hydrogen</b>
+      <div class="box danger"><span class="box-label">Your carrier gas is hydrogen</span>
       Unlike most GCs (which use helium), this instrument uses <b>hydrogen as the carrier gas</b> — and the same H₂ also serves as the <b>TCD reference</b> gas and the <b>FID fuel</b>. The FID's air comes from the GC's <b>internal air compressor</b>. In practice one H₂ source runs almost everything, and the entire flow path carries hydrogen, so ventilation and leak-checking matter (see Safety). One consequence: a TCD is blind to whatever gas is its carrier, so <b>H₂ cannot be measured on the TCD here</b> — it is used in large excess and tracked by the mass-flow controllers or found by difference, not as a GC peak.</div>
-      <div class="call warn"><span class="ic">&#9888;</span><b class="lbl">A note on water (H₂O)</b>
+      <div class="box warn"><span class="box-label">A note on water (H₂O)</span>
       Water is awkward on these columns and detectors and is often <b>not quantified</b> (it may be trapped, vented, or only seen qualitatively). Check with your PI how — or whether — your method reports H₂O before assuming a number is meaningful.</div>
 
       <h3>The front panel — reading zones &amp; actuals</h3>
@@ -307,7 +370,7 @@
         <img class="shot" src="img/gc-temperatures.jpg" alt="Close-up of the Injector-Detector-Column Oven Temperatures section showing each heated zone column">
         <figcaption><b>Temperature zones.</b> Left to right: <b>Trap&nbsp;1–2</b>, <b>Valve&nbsp;1–3</b>, <b>Methanizer</b>, <b>Desorber</b>, <b>Injector&nbsp;1–2</b>, <b>Detector / FID&nbsp;#1–#2</b>, <b>ECD&nbsp;Cell</b>, <b>TCD&nbsp;Cell</b>, <b>Column Oven&nbsp;1–2</b>, and <b>Oven Max</b>. These are the zones whose temperatures you fill into <a href="#settings">Your Lab's Settings</a> below — step <b>DISPLAY SELECT</b> to each one and read its value off the panel.</figcaption>
       </figure>
-      <div class="call warn"><span class="ic">&#9888;</span><b class="lbl">Read, don't randomly change</b>
+      <div class="box warn"><span class="box-label">Read, don't randomly change</span>
       Use the panel to <b>verify</b> values and watch the STATUS LEDs go green before a run. Don't change setpoints on a whim — temperatures, EPC pressure and FID flows were set at install for this method. If a value looks wrong, confirm the intended number with your PI and change it in PeakSimple, then watch the panel ACTUAL catch up.</div>
 
       <h3>Valve plumbing &amp; the relay map</h3>
@@ -316,13 +379,13 @@
         <img class="shot" src="img/gc-valve-diagram.jpg" alt="Valve port schematics for the Multi-Gas #5 configuration and the 10-port backflush valve #3, in LOAD and INJECT positions">
         <figcaption><b>This unit's valve schematics</b> (Multi-Gas&nbsp;#5): each rotary valve drawn in both <b>LOAD</b> and <b>INJECT</b> positions, showing the carrier paths through the <b>MolSieve&nbsp;5A</b>, <b>HayeSep&nbsp;D</b> and <b>Alumina</b> columns to the <b>TCD</b>, <b>methanizer</b> and <b>FID</b>. Valve&nbsp;#3 is the <b>10-port backflush</b> valve.</figcaption>
       </figure>
-      <div class="call note"><span class="ic">&#8505;</span><b class="lbl">This lab's valve&nbsp;&rarr;&nbsp;relay map</b>
+      <div class="box info"><span class="box-label">This lab's valve&nbsp;&rarr;&nbsp;relay map</span>
       On this instrument the physical valves map to PeakSimple relay letters as <b>V1&nbsp;=&nbsp;relay&nbsp;G</b>, <b>V2&nbsp;=&nbsp;relay&nbsp;F</b>, <b>V3&nbsp;=&nbsp;relay&nbsp;E</b>. Relay&nbsp;<b>G</b> rotates the sample valve to INJECT; relay&nbsp;<b>F</b> is the second (column-switch / backflush) valve. Always confirm against the labels on the GC's <b>right-side panel</b> before editing the event table.</div>
     </section>
-<section id="settings">
-      <h2><span class="secnum">2</span>Your Lab's Settings <span style="font-size:.5em;font-weight:600;color:#6b3fa0;align-self:center">fill in once, then print</span></h2>
+<section class="sop" id="settings">
+      <div class="sec-head"><span class="sec-num">02</span><h2 class="sec-title">Your Lab's Settings <span style="font-size:.5em;font-weight:600;color:#6b3fa0;align-self:center">fill in once, then print</span></h2></div>
       <p>These numbers are specific to your instrument and RWGS method. They are <b>not</b> in any generic manual — get them from your PI, the method sheet taped to the GC, or a senior student. Click any purple field to type your value. Then everyone uses the same settings.</p>
-      <div class="call fill"><span class="ic">&#9998;</span><b class="lbl">Editable</b>
+      <div class="box info"><span class="box-label">Editable</span>
       The fields below are click-to-edit. After filling them in, use <b>Ctrl/Cmd&nbsp;+&nbsp;P</b> to print this page (or the cheat sheet) so the values are captured on paper. (Typed values are not permanently saved into the file unless you re-save the page.)</div>
       <div class="settings">
         <table>
@@ -341,13 +404,13 @@
           <tr><th>Where data is saved</th><td><span class="val" contenteditable="true">C:\Peak488Win8\</span><span class="unit">PeakSimple default folder; after the run copy the channels you need to <code>C:\Data\</code> under the operators' initials — see <a href="page-operation.html#files">File Organization</a></span></td></tr>
         </table>
       </div>
-      <div class="call warn"><span class="ic">&#9888;</span><b class="lbl">Hardware values are typical defaults — verify before you trust them</b>
+      <div class="box warn"><span class="box-label">Hardware values are typical defaults — verify before you trust them</span>
       The detector and EPC numbers above (TCD, FID, methanizer, valve-oven temperatures; carrier pressure; FID flows) are pre-filled with <b>typical SRI 8610C Multi-Gas defaults</b>, <b>not</b> measured from this unit. Before relying on them, step <b>DISPLAY SELECT</b> through each zone on the front panel, confirm the live value, correct anything that differs, and re-save or print this page. The <b>oven program (75&nbsp;°C / 11&nbsp;min)</b>, <b>run times</b>, <b>valve relays &amp; timing</b>, <b>board 302</b> and <b>USB connection</b> are confirmed for this instrument.</div>
-      <div class="call note"><span class="ic">&#8505;</span><b class="lbl">Where these values live</b>
+      <div class="box info"><span class="box-label">Where these values live</span>
       Temperatures, EPC pressure and FID flows are <b>hardware zone setpoints on the instrument</b>, not stored in the control file. Read them off the GC's <b>zone display / PeakSimple status bar</b> (each zone shows its live value) or the original SRI setup sheet from installation. The relays, run times and valve timing above come from the method itself.</div>
     </section>
-<section id="sources">
-      <h2><span class="secnum">3</span>Sources &amp; Further Reading</h2>
+<section class="sop" id="sources">
+      <div class="sec-head"><span class="sec-num">03</span><h2 class="sec-title">Sources &amp; Further Reading</h2></div>
       <p>This guide was built from SRI's own PeakSimple documentation and your instrument's configuration paperwork. For deeper detail, the original SRI documents are at <a href="https://srigc.com/public/documents-downloads" target="_blank" rel="noopener">srigc.com/public/documents-downloads</a>:</p>
       <ul>
         <li><a href="https://srigc.com/public/storage/downloads/PeakSimple%20Basic.pdf" target="_blank" rel="noopener">PeakSimple Basic Tutorial</a> — launching, connecting, opening files, display/zoom, integration, calibration, export to Excel.</li>
@@ -361,8 +424,12 @@
       <p style="color:#9aa4ad;font-size:.82rem;border-top:1px solid var(--line);padding-top:14px;margin-top:22px">SRI 8610C GC + PeakSimple — Student User Guide · Porosoff Research Group, University of Rochester. Verify all setpoints against your instrument before running.</p>
       <a class="backtop" href="#top">↑ back to top</a>
     </section>
-  </main>
-</div>
+  </div>
+<footer>
+  <div class="footer-inner">
+    SRI 8610C GC + PeakSimple — Student Guide &middot; Porosoff Research Group, University of Rochester. Verify all setpoints against your instrument before running. <a href="#top">&uarr; back to top</a>
+  </div>
+</footer>
 <script>
   // Active TOC highlight
   (function(){

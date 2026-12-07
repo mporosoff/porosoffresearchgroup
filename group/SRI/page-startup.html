@@ -307,6 +307,67 @@
       <div class="sec-head"><span class="sec-num">04</span><h2 class="sec-title">Shutdown &amp; Standby</h2></div>
       <p class="lead">Most of the time you do <b>not</b> fully shut the GC down — you leave it in <b>standby</b> with carrier still flowing, which is what protects the columns. A full shutdown is only for column changes, maintenance, or extended downtime.</p>
 
+      <h3>Idle-state quick reference</h3>
+      <p>How to leave the instrument for different lengths of downtime, from a short gap between runs to a full cold shutdown. <b>Find the column that matches how long the GC will sit, then read down it.</b> The detailed standby and shutdown steps follow below.</p>
+      <table class="sop-table">
+        <thead>
+          <tr>
+            <th>Parameter</th>
+            <th>Between runs (&lt;&nbsp;4&nbsp;hours)</th>
+            <th>Overnight / weekend idle</th>
+            <th>1&nbsp;week+ (warm standby)</th>
+            <th>1&nbsp;week+ (full cold shutdown)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><b>Column oven</b></td>
+            <td>Method initial temp (e.g. 40&nbsp;°C)</td>
+            <td>40–50&nbsp;°C (isothermal)</td>
+            <td>40–50&nbsp;°C (100&nbsp;°C if wet streams)</td>
+            <td>Ambient / room temp (&lt;&nbsp;40&nbsp;°C)</td>
+          </tr>
+          <tr>
+            <td><b>Carrier gas flow</b></td>
+            <td>Full method flow (15–27&nbsp;PSI)</td>
+            <td>Reduced (5–10&nbsp;PSI; keep &gt;&nbsp;3&nbsp;PSI)</td>
+            <td>Trickle flow (3–5&nbsp;PSI / 2–5&nbsp;mL/min)</td>
+            <td>OFF (close main cylinder valve after cool-down)</td>
+          </tr>
+          <tr>
+            <td><b>TCD filament</b></td>
+            <td>ON (Low or High per method)</td>
+            <td>LOW or OFF</td>
+            <td>OFF</td>
+            <td>OFF</td>
+          </tr>
+          <tr>
+            <td><b>FID / methanizer</b></td>
+            <td>Flame lit / full H₂ &amp; air flow</td>
+            <td>Flame OFF / support gases closed</td>
+            <td>Flame OFF / support gases closed</td>
+            <td>Flame OFF / support gases closed</td>
+          </tr>
+          <tr>
+            <td><b>Detector / valve zones</b></td>
+            <td>Full operating temp</td>
+            <td>Full operating temp (or ~100&nbsp;°C)</td>
+            <td>100–150&nbsp;°C (prevents condensation)</td>
+            <td>Ambient / room temp (&lt;&nbsp;40&nbsp;°C)</td>
+          </tr>
+          <tr>
+            <td><b>GC main power</b></td>
+            <td>ON</td>
+            <td>ON</td>
+            <td>ON (relays in default LOAD)</td>
+            <td>OFF (once all zones &lt;&nbsp;40&nbsp;°C)</td>
+          </tr>
+        </tbody>
+      </table>
+      <p style="font-size:0.82rem;color:var(--muted);margin-top:-0.4rem">
+        <b>Notes.</b> Before reheating from a cold or warm-standby state, purge the columns with the carrier (H₂) for ~30&nbsp;min first. Extinguish the FID flame whenever the GC is idle overnight or longer.
+      </p>
+
       <h3>Standby — the normal idle state</h3>
       <p>Between experiments and overnight, keep the instrument ready and the columns protected:</p>
       <ol class="steps">
